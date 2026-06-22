@@ -1,7 +1,7 @@
 # ReAct Agent 二进制静态分析实验
 学号：25140900 姓名：邓朵朵
 ## 1. 实验环境
-Windows11 + Python3.11
+Windows11 + Python3.8
 - Radare2 Windows版 D:\tools\radare2
 - Ghidra 10.4 Windows无头 D:\tools\ghidra104
 - LLM Model: qwen-plus（阿里云百炼通义千问）
