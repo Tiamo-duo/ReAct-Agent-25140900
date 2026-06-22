@@ -1,0 +1,13 @@
+# 二进制样本
+targets/challenge
+# LLM密钥
+.env
+# Ghidra临时工程
+ghidra_temp_proj/
+# Python缓存
+__pycache__/
+*.pyc
+# 工具本地压缩包
+*.zip
+# 临时日志
+*.tmp
